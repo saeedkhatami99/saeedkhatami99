@@ -61,17 +61,11 @@
 | :----------: | :-------------------: |
 | ![game](resources/lol/game.png)| ![lol](resources/lol/lol.png)|
 
-## sEMU (steam Emulator)
-
-## eEMU (epic online service Emulator)
-
 ## GLA (university project)
 
 |            |                     |
 | :----------: | :-------------------: |
 | ![gla](resources/gla/gla.png)|
-
-## KompresKonvert (compressing and converting wide range of multimedia files via ffmpeg)
 
 ## NightreignFA (translating elden ring nightreign to persian)
 
@@ -90,17 +84,3 @@
 
 ## jetCon-nano-jp461 (tinkering with jeson nano to make it boot via usb)
 
-## Ecomulator-Cast
-
-more details will upload and post here. everythin is now in private repos.
-
-<!-- LOC-START -->
-```
-Lines Written Instead of Touching Grass: 1145211
----------------------------------------------
-saeedkhatami99 142
-CommitACrime 45
----------------------------------------------
-Secret Projects Coded in the Dark: 1145024
-```
-<!-- LOC-END -->
